@@ -1,1 +1,1 @@
-Welcome to the The-Landmine-Guy-Sakutaro-Fujii-Prince-like- wiki!
+Welcome to the The-Landmine-Guy-Sakutaro-Fujii-Princess-like- uuuwiki!
